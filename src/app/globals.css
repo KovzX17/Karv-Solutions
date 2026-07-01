@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas: #070b16;
+  --ink: #f4f1ea;
+  --muted: #9aa3b8;
+  /* House accent — champagne gold. */
+  --gold: #e9c46a;
+  --gold-bright: #f6dfa0;
+  --gold-deep: #b8893a;
+
+  /* Per-page accent. Defaults to the house gold; each service page overrides
+     --accent and --accent-rgb on its root wrapper. */
+  --accent: #e9c46a;
+  --accent-rgb: 233, 196, 106;
+
+  /* Fontshare families, wired into Tailwind via tailwind.config.ts */
+  --font-display: "Clash Display", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Boska", ui-serif, Georgia, serif;
+  --font-body: "General Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+/* ── Ambient background ─────────────────────────────────────────────────────
+   A slow, colour-shifting aurora + a fine grain overlay. Sits behind all
+   content and reacts to the active --accent. */
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.ambient::before,
+.ambient::after {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.5;
+}
+.ambient::before {
+  width: 60vw;
+  height: 60vw;
+  top: -18vw;
+  left: -8vw;
+  background: radial-gradient(
+    closest-side,
+    rgba(var(--accent-rgb), 0.28),
+    transparent
+  );
+  animation: aurora 18s ease-in-out infinite;
+}
+.ambient::after {
+  width: 46vw;
+  height: 46vw;
+  top: -6vw;
+  right: -6vw;
+  background: radial-gradient(
+    closest-side,
+    rgba(233, 196, 106, 0.16),
+    transparent
+  );
+  animation: aurora 22s ease-in-out infinite reverse;
+}
+
+/* Film-grain overlay. Subtle, fixed, above the aurora but below content. */
+.grain {
+  position: fixed;
+  inset: -50%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* ── Accent helpers ─────────────────────────────────────────────────────────
+   Read the active --accent so the same markup recolours per service page. */
+.accent-text {
+  color: var(--accent);
+}
+.accent-bg {
+  background-color: var(--accent);
+}
+.accent-border {
+  border-color: rgba(var(--accent-rgb), 0.45);
+}
+.accent-soft {
+  background-color: rgba(var(--accent-rgb), 0.12);
+}
+.accent-ring {
+  box-shadow: 0 0 0 1px rgba(var(--accent-rgb), 0.35);
+}
+.accent-glow {
+  box-shadow: 0 0 60px 0 rgba(var(--accent-rgb), 0.28);
+}
+.accent-glow-sm {
+  box-shadow: 0 0 24px 0 rgba(var(--accent-rgb), 0.24);
+}
+
+/* Accent gradient text for hero highlights. */
+.text-accent-gradient {
+  background: linear-gradient(
+    100deg,
+    var(--accent) 0%,
+    color-mix(in srgb, var(--accent) 55%, #ffffff) 55%,
+    var(--accent) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* House gold gradient text (parent brand). */
+.text-gold-gradient {
+  background: linear-gradient(100deg, #b8893a 0%, #f6dfa0 45%, #e9c46a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Glassy card surface used across the site. */
+.glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.04),
+    rgba(255, 255, 255, 0.015)
+  );
+  border: 1px solid var(--tw-hairline, rgba(244, 241, 234, 0.1));
+  backdrop-filter: blur(10px);
+}
+
+/* Hairline gradient divider. */
+.rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(244, 241, 234, 0.18),
+    transparent
+  );
+}
+
+/* Tabular figures for counting numbers. */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Subtle top-edge sheen on premium cards. */
+.card-sheen {
+  position: relative;
+}
+.card-sheen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(var(--accent-rgb), 0.5),
+    transparent 40%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+.card-sheen:hover::before {
+  opacity: 1;
+}
+
+::selection {
+  background: var(--gold);
+  color: #070b16;
+}
+
+/* Thin scrollbar tuned to the dark theme. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(233, 196, 106, 0.3) transparent;
+}
+
+/* Legal document typography. */
+.legal p {
+  line-height: 1.7;
+}
+.legal a {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
