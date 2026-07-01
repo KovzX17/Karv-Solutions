@@ -6,12 +6,12 @@
 export const COMPANY = {
   name: "Karv Solutions",
   legalName: "Karv Solutions",
-  tagline: "One trusted name. Six specialist businesses.",
+  tagline: "The people you call when it has to be right.",
   descriptor:
-    "Karv Solutions is a multi-disciplinary group spanning healthcare, marketing, astrology, education, hospitality and technology — six specialist businesses, each led by people who do only this, all held to a single uncompromising standard.",
+    "Karv Solutions brings together specialist teams in healthcare, marketing, astrology, education, hospitality and technology — each led by people who do only this, and who hold their work to a standard you can feel from the first conversation.",
 
   // Contact — edit these to change every CTA and the footer/contact page.
-  email: "kovidakanetkar@gmail.com",
+  email: "ruchira.kanetkar@gmail.com",
   phoneDisplay: "+91 94055 43053",
   whatsappNumber: "919405543053", // digits only, country code first
   city: "Pune, Maharashtra, India",

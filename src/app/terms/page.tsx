@@ -24,10 +24,11 @@ export default function TermsPage() {
     >
       <LegalSection heading="Our services">
         <p>
-          {COMPANY.name} operates six verticals: Karv Health Care, Karv Marketing
-          Services, Karv Astro Consultation, Karv Education (Knowledge Centre),
-          Karv Hospitality and Karv Tech Services. Each service has its own scope,
-          which we&apos;ll confirm with you before we begin.
+          {COMPANY.name} operates several service lines, including Karv Health
+          Care, Karv Marketing Services, Karv Astro Consultation, Karv Education
+          (Knowledge Centre), Karv Hospitality and Karv Tech Services. Each
+          service has its own scope, which we&apos;ll confirm with you before we
+          begin.
         </p>
       </LegalSection>
 

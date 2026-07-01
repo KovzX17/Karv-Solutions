@@ -7,7 +7,7 @@ import { COMPANY } from "@/lib/company";
 
 const TITLE = "Karv Solutions — Healthcare · Marketing · Astrology · Education · Hospitality · Tech";
 const DESCRIPTION =
-  "One group, six ways forward. Karv Solutions delivers healthcare, marketing, astrology, education, hospitality and technology — under one name you can trust.";
+  "Karv Solutions — specialist teams in healthcare, marketing, astrology, education, hospitality and technology, each led by people who do only this and hold their work to a standard you can feel.";
 const SITE_URL = "https://karvsolutions.vercel.app";
 
 export const metadata: Metadata = {

@@ -53,7 +53,7 @@ export default function ContactPage() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="mx-auto mt-6 max-w-xl text-lg text-muted">
-              One message reaches all six businesses. Tell us what you need and
+              One message reaches the whole of Karv. Tell us what you need and
               the right team will get back to you — usually the same day.
             </p>
           </Reveal>

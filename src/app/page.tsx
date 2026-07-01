@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Reveal, CountUp } from "@/components/Reveal";
+import { Reveal } from "@/components/Reveal";
 import Icon from "@/components/Icons";
 import Testimonials from "@/components/Testimonials";
 import { PrimaryCta } from "@/components/Cta";
@@ -15,8 +15,8 @@ const HERO_CTA = {
 const PILLARS = [
   {
     icon: "shield" as const,
-    title: "One name, fully accountable",
-    body: "Six businesses, one signature. When it carries the Karv name, a real, named team stands behind it — no call-centre hand-offs, nowhere to hide.",
+    title: "Real people, fully accountable",
+    body: "Reach us and you reach a real, named person who owns your outcome — not a queue, not a ticket, not a hand-off to someone who never picks up.",
   },
   {
     icon: "heart" as const,
@@ -59,24 +59,24 @@ export default function HomePage() {
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-muted shadow-card">
               <span className="h-1.5 w-1.5 animate-pulseGlow rounded-full bg-brand" />
-              A multi-disciplinary group · {COMPANY.city.split(",")[0]}
+              A group of specialists · {COMPANY.city.split(",")[0]}
             </span>
           </Reveal>
 
           <Reveal delay={0.06}>
             <h1 className="mt-7 font-display text-5xl font-bold leading-[0.98] tracking-tight sm:text-7xl">
-              Six specialist businesses.
+              Whatever it is,
               <br />
-              <span className="text-brand-gradient">One relentless standard.</span>
+              we do it <span className="text-brand-gradient">properly.</span>
             </h1>
           </Reveal>
 
           <Reveal delay={0.12}>
             <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-              From a registered clinical establishment to an AI-native software
-              studio, Karv Solutions brings six very different businesses under a
-              single trusted name — each run by specialists, each held to a
-              standard most companies only put in their taglines.
+              Healthcare, marketing, astrology, education, hospitality,
+              technology — different worlds, each run by specialists who live and
+              breathe it, and every one held to a standard you can feel from the
+              very first conversation.
             </p>
           </Reveal>
 
@@ -86,7 +86,7 @@ export default function HomePage() {
                 href="#services"
                 className="group inline-flex items-center gap-2 rounded-2xl bg-brand px-7 py-4 font-display text-base font-semibold text-canvas shadow-brand transition-all hover:bg-brandDeep active:scale-[0.98]"
               >
-                Explore our services
+                Explore what we do
                 <span className="transition-transform group-hover:translate-y-0.5">↓</span>
               </a>
               <a
@@ -121,18 +121,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── STATS ────────────────────────────────────────────────────────── */}
+      {/* ── PROOF STRIP ──────────────────────────────────────────────────── */}
       <section className="border-y border-hairline bg-white">
         <div className="mx-auto grid max-w-6xl grid-cols-2 gap-y-8 px-5 py-12 sm:grid-cols-4">
           {[
-            { n: 6, suffix: "", label: "Specialist divisions" },
-            { n: 1, suffix: "", label: "Name behind them all" },
-            { n: 100, suffix: "%", label: "People-first, always" },
-            { n: 24, suffix: "/7", label: "Reachable when you need us" },
+            { value: "Pune", label: "& online, across India" },
+            { value: "24/7", label: "Reachable when you need us" },
+            { value: "100%", label: "Confidential & accountable" },
+            { value: "Free", label: "First astrology reading" },
           ].map((s) => (
             <Reveal key={s.label} className="text-center">
               <div className="font-display text-4xl font-bold text-brand sm:text-5xl">
-                <CountUp to={s.n} suffix={s.suffix} />
+                {s.value}
               </div>
               <div className="mt-2 text-xs uppercase tracking-widest text-muted sm:text-sm">
                 {s.label}
@@ -150,12 +150,12 @@ export default function HomePage() {
               What we do
             </p>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-              One group. Six ways we move you forward.
+              Whatever you need, there's a team that lives for it.
             </h2>
             <p className="mt-4 text-lg text-muted">
-              Care, growth, guidance, learning, hospitality or engineering —
-              there's a Karv business built for each, and the same standard
-              behind every one.
+              Care, growth, guidance, learning, hospitality, engineering — find
+              the one you're after. Each is run by specialists who take it every
+              bit as seriously as you do.
             </p>
           </div>
         </Reveal>
@@ -178,7 +178,7 @@ export default function HomePage() {
                 Why Karv
               </p>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-                Different industries. One unmistakable standard.
+                Why people trust us with what matters.
               </h2>
             </div>
           </Reveal>
@@ -201,8 +201,8 @@ export default function HomePage() {
       {/* ── TESTIMONIALS ─────────────────────────────────────────────────── */}
       <Testimonials
         items={HOME_TESTIMONIALS}
-        title="Trusted across every vertical"
-        lead="The same families and founders come back to Karv for completely different needs. That trust is the whole point."
+        title="Why they keep coming back"
+        lead="Families and founders return to Karv again and again — often for something completely different each time. That trust is the whole point."
       />
 
       {/* ── FINAL CTA ────────────────────────────────────────────────────── */}
@@ -211,12 +211,12 @@ export default function HomePage() {
           <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-hairline bg-white p-10 text-center shadow-card sm:p-16">
             <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(80%_120%_at_50%_0%,rgba(124,58,237,0.12),transparent_70%)]" />
             <h2 className="mx-auto max-w-2xl font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-              Whatever you need, there's a{" "}
-              <span className="text-brand-gradient">Karv</span> for it.
+              Let's get it done —{" "}
+              <span className="text-brand-gradient">properly.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-md text-lg text-muted">
               Tell us what you're after and we'll point you to the right team —
-              or just handle it ourselves.
+              or simply handle it ourselves.
             </p>
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
               <PrimaryCta cta={HERO_CTA} />

@@ -63,25 +63,25 @@ export function renderOgImage() {
           <div
             style={{
               display: "flex",
-              fontSize: 74,
+              fontSize: 76,
               fontWeight: 800,
               lineHeight: 1.04,
               letterSpacing: -2,
             }}
           >
-            Six specialist businesses.
+            Whatever it is,
           </div>
           <div
             style={{
               display: "flex",
-              fontSize: 74,
+              fontSize: 76,
               fontWeight: 800,
               lineHeight: 1.04,
               letterSpacing: -2,
               color: "#7C3AED",
             }}
           >
-            One relentless standard.
+            we do it properly.
           </div>
         </div>
 

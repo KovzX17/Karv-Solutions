@@ -9,7 +9,7 @@ import { COMPANY, whatsapp } from "@/lib/company";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Karv Solutions is a multi-disciplinary group spanning healthcare, marketing, astrology, education, hospitality and technology — built on one idea: do it properly.",
+    "Karv Solutions — specialist teams across healthcare, marketing, astrology, education, hospitality and technology, built on one idea: do it properly.",
 };
 
 const VALUES = [
@@ -51,8 +51,9 @@ export default function AboutPage() {
             <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted">
               Karv Solutions began with one belief: that most things are done
               carelessly, and that there's a real business in simply doing them
-              properly. Today that belief runs through six very different
-              verticals — but the standard behind them never changes.
+              properly. Today it shows up in everything we touch — from a
+              doctor's video call to a launched piece of software — and it never
+              bends.
             </p>
           </Reveal>
         </div>
@@ -71,8 +72,8 @@ export default function AboutPage() {
             </p>
             <p>
               Each time, the answer was the same: gather genuine specialists,
-              hold them to an uncompromising standard, and put a single trusted
-              name behind the result. That name is{" "}
+              hold them to an uncompromising standard, and put our own name
+              behind the result. That name is{" "}
               <span className="font-semibold text-brand">Karv</span>.
             </p>
             <p>
@@ -119,7 +120,7 @@ export default function AboutPage() {
       <section className="mx-auto max-w-7xl px-5 py-20">
         <Reveal>
           <h2 className="text-center font-display text-3xl font-bold tracking-tight sm:text-4xl">
-            The six businesses
+            The teams behind Karv
           </h2>
         </Reveal>
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
