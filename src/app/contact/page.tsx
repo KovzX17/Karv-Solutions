@@ -42,13 +42,13 @@ export default function ContactPage() {
       <section className="relative overflow-hidden">
         <div className="mx-auto max-w-4xl px-5 pb-10 pt-16 text-center md:pt-24">
           <Reveal>
-            <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white/[0.03] px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-muted">
+            <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white shadow-card px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-muted">
               Contact
             </span>
           </Reveal>
           <Reveal delay={0.06}>
             <h1 className="mt-7 font-display text-5xl font-bold leading-[1] tracking-tight sm:text-6xl">
-              Let's <span className="text-gold-gradient">talk.</span>
+              Let's <span className="text-brand-gradient">talk.</span>
             </h1>
           </Reveal>
           <Reveal delay={0.12}>
@@ -67,8 +67,8 @@ export default function ContactPage() {
             <div className="space-y-4">
               {METHODS.map((m) => {
                 const inner = (
-                  <div className="flex items-center gap-4 rounded-2xl border border-hairline bg-white/[0.03] p-5">
-                    <span className="flex h-12 w-12 flex-none items-center justify-center rounded-xl bg-gold/15 text-gold">
+                  <div className="flex items-center gap-4 rounded-2xl border border-hairline bg-white shadow-card p-5">
+                    <span className="flex h-12 w-12 flex-none items-center justify-center rounded-xl bg-brand/15 text-brand">
                       <Icon name={m.icon} className="h-6 w-6" />
                     </span>
                     <div>
@@ -103,7 +103,7 @@ export default function ContactPage() {
                 );
               })}
 
-              <div className="rounded-2xl border border-hairline bg-white/[0.02] p-5">
+              <div className="rounded-2xl border border-hairline bg-white p-5">
                 <div className="text-xs font-semibold uppercase tracking-widest text-muted">
                   Jump straight to a service
                 </div>
@@ -128,7 +128,7 @@ export default function ContactPage() {
 
           {/* Right: form */}
           <Reveal delay={0.1}>
-            <div className="card-sheen relative rounded-3xl border border-hairline bg-white/[0.03] p-7 sm:p-8">
+            <div className="card-sheen relative rounded-3xl border border-hairline bg-white shadow-card p-7 sm:p-8">
               <h2 className="font-display text-2xl font-bold">Send us a message</h2>
               <p className="mt-1.5 text-sm text-muted">
                 No forms lost in an inbox — this goes straight to our WhatsApp.

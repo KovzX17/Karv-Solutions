@@ -6,9 +6,9 @@
 export const COMPANY = {
   name: "Karv Solutions",
   legalName: "Karv Solutions",
-  tagline: "One group. Six ways forward.",
+  tagline: "One trusted name. Six specialist businesses.",
   descriptor:
-    "A multi-disciplinary group delivering healthcare, marketing, astrology, education, hospitality and technology — under one name you can trust.",
+    "Karv Solutions is a multi-disciplinary group spanning healthcare, marketing, astrology, education, hospitality and technology — six specialist businesses, each led by people who do only this, all held to a single uncompromising standard.",
 
   // Contact — edit these to change every CTA and the footer/contact page.
   email: "kovidakanetkar@gmail.com",

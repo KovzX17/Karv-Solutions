@@ -41,7 +41,7 @@ export default function Testimonials({
       <div className="mt-12 grid gap-5 md:grid-cols-2">
         {items.map((t, i) => (
           <Reveal key={t.name} delay={(i % 2) * 0.08}>
-            <figure className="card-sheen relative h-full rounded-3xl border border-hairline bg-white/[0.03] p-7 backdrop-blur-sm">
+            <figure className="card-sheen relative h-full rounded-3xl border border-hairline bg-white shadow-card p-7 backdrop-blur-sm">
               <div className="mb-4">
                 <Stars />
               </div>

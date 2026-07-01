@@ -29,7 +29,7 @@ export default function ContactForm() {
   };
 
   const field =
-    "w-full rounded-xl border border-hairline bg-white/[0.03] px-4 py-3 text-sm text-ink placeholder:text-muted/70 outline-none transition-colors focus:border-gold/50";
+    "w-full rounded-xl border border-hairline bg-white px-4 py-3 text-sm text-ink placeholder:text-muted/70 outline-none transition-colors focus:border-brand/60 focus:ring-4 focus:ring-brand/10";
 
   return (
     <form onSubmit={onSubmit} className="space-y-4">
@@ -82,7 +82,7 @@ export default function ContactForm() {
 
       <button
         type="submit"
-        className="group inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gold px-6 py-4 font-display text-base font-semibold text-canvas shadow-goldSm transition-transform active:scale-[0.99]"
+        className="group inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-brand px-6 py-4 font-display text-base font-semibold text-canvas shadow-brandSm transition-transform hover:bg-brandDeep active:scale-[0.99]"
       >
         Send on WhatsApp
         <span className="transition-transform group-hover:translate-x-0.5">→</span>

@@ -83,7 +83,7 @@ export default function SiteHeader() {
                       <Link
                         key={s.slug}
                         href={`/${s.slug}`}
-                        className="group flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-white/5"
+                        className="group flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-brand/[0.06]"
                       >
                         <span
                           className="mt-0.5 flex h-9 w-9 flex-none items-center justify-center rounded-lg"
@@ -124,7 +124,7 @@ export default function SiteHeader() {
             href={whatsapp("Hi Karv Solutions — I'd like to get in touch.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-2 rounded-full bg-gold px-5 py-2.5 font-display text-sm font-semibold text-canvas shadow-goldSm transition-transform active:scale-95"
+            className="ml-2 rounded-full bg-brand px-5 py-2.5 font-display text-sm font-semibold text-canvas shadow-brandSm transition-transform active:scale-95"
           >
             Get in touch
           </a>
@@ -152,7 +152,7 @@ export default function SiteHeader() {
             className="fixed inset-0 z-50 lg:hidden"
           >
             <div
-              className="absolute inset-0 bg-canvas/80 backdrop-blur-sm"
+              className="absolute inset-0 bg-ink/25 backdrop-blur-sm"
               onClick={() => setMenuOpen(false)}
             />
             <motion.div
@@ -184,7 +184,7 @@ export default function SiteHeader() {
                     key={s.slug}
                     href={`/${s.slug}`}
                     onClick={() => setMenuOpen(false)}
-                    className="flex items-center gap-3 rounded-xl p-3 transition-colors hover:bg-white/5"
+                    className="flex items-center gap-3 rounded-xl p-3 transition-colors hover:bg-brand/[0.06]"
                   >
                     <span
                       className="flex h-9 w-9 flex-none items-center justify-center rounded-lg"
@@ -205,7 +205,7 @@ export default function SiteHeader() {
                     key={l.href}
                     href={l.href}
                     onClick={() => setMenuOpen(false)}
-                    className="block rounded-xl p-3 font-display text-base font-medium transition-colors hover:bg-white/5"
+                    className="block rounded-xl p-3 font-display text-base font-medium transition-colors hover:bg-brand/[0.06]"
                   >
                     {l.label}
                   </Link>
@@ -216,7 +216,7 @@ export default function SiteHeader() {
                 href={whatsapp("Hi Karv Solutions — I'd like to get in touch.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 rounded-2xl bg-gold px-5 py-4 text-center font-display text-base font-semibold text-canvas shadow-goldSm"
+                className="mt-6 rounded-2xl bg-brand px-5 py-4 text-center font-display text-base font-semibold text-canvas shadow-brandSm"
               >
                 Get in touch
               </a>

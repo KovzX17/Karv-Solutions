@@ -15,7 +15,7 @@ spanning six verticals:
 ## Stack
 
 - **Next.js 15** (App Router) + **React 19** + **TypeScript**
-- **Tailwind CSS 3** with a bespoke navy + champagne-gold design system
+- **Tailwind CSS 3** with a bespoke white + violet design system
 - **framer-motion** for scroll reveals and micro-interactions
 - Fully static — no backend or secrets required to run or deploy
 

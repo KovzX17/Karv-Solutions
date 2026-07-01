@@ -38,7 +38,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
             {/* Copy */}
             <div>
               <Reveal>
-                <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium uppercase tracking-widest">
+                <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white shadow-card px-3.5 py-1.5 text-xs font-medium uppercase tracking-widest">
                   <span className="flex h-6 w-6 items-center justify-center rounded-md accent-soft accent-text">
                     <Icon name={s.icon} className="h-3.5 w-3.5" />
                   </span>
@@ -81,7 +81,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
 
       {/* Stats */}
       {s.stats && s.stats.length > 0 && (
-        <section className="border-y border-hairline bg-white/[0.015]">
+        <section className="border-y border-hairline bg-white">
           <div className="mx-auto grid max-w-5xl grid-cols-3 divide-x divide-hairline px-5">
             {s.stats.map((st) => (
               <div key={st.label} className="px-3 py-8 text-center">
@@ -104,7 +104,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {s.subServices.map((sub, i) => (
               <Reveal key={sub.name} delay={i * 0.08}>
-                <div className="card-sheen relative flex h-full flex-col overflow-hidden rounded-3xl border border-hairline bg-white/[0.03] p-8">
+                <div className="card-sheen relative flex h-full flex-col overflow-hidden rounded-3xl border border-hairline bg-white shadow-card p-8">
                   <span className="flex h-12 w-12 items-center justify-center rounded-xl accent-soft accent-text">
                     <Icon name={sub.icon} className="h-6 w-6" />
                   </span>
@@ -143,7 +143,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
           <div className="mt-12 grid gap-5 sm:grid-cols-2">
             {s.offerings.map((o, i) => (
               <Reveal key={o.title} delay={(i % 2) * 0.08}>
-                <div className="card-sheen group relative flex h-full gap-5 rounded-3xl border border-hairline bg-white/[0.03] p-7 transition-transform hover:-translate-y-1">
+                <div className="card-sheen group relative flex h-full gap-5 rounded-3xl border border-hairline bg-white shadow-card p-7 transition-transform hover:-translate-y-1">
                   <span className="flex h-12 w-12 flex-none items-center justify-center rounded-xl accent-soft accent-text transition-colors">
                     <Icon name={o.icon} className="h-6 w-6" />
                   </span>
@@ -162,7 +162,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
       {s.person && (
         <section className="mx-auto max-w-5xl px-5 py-12">
           <Reveal>
-            <div className="card-sheen relative overflow-hidden rounded-3xl border border-hairline bg-white/[0.03] p-8 sm:p-12">
+            <div className="card-sheen relative overflow-hidden rounded-3xl border border-hairline bg-white shadow-card p-8 sm:p-12">
               <div className="flex flex-col items-center gap-8 sm:flex-row sm:items-start">
                 <div
                   className="flex h-24 w-24 flex-none items-center justify-center rounded-2xl font-display text-4xl font-bold accent-soft accent-text"
@@ -186,7 +186,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
       )}
 
       {/* Why us */}
-      <section className="border-y border-hairline bg-white/[0.015]">
+      <section className="border-y border-hairline bg-white">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
             <div>
@@ -209,7 +209,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
           <div className="grid gap-3 sm:grid-cols-2">
             {s.highlights.map((h, i) => (
               <Reveal key={h} delay={(i % 2) * 0.06}>
-                <div className="flex h-full items-start gap-3 rounded-2xl border border-hairline bg-white/[0.02] p-5">
+                <div className="flex h-full items-start gap-3 rounded-2xl border border-hairline bg-canvas p-5">
                   <span className="mt-0.5 flex h-6 w-6 flex-none items-center justify-center rounded-full accent-bg text-canvas">
                     <Icon name="check" className="h-3.5 w-3.5" strokeWidth={2.6} />
                   </span>
@@ -227,7 +227,7 @@ export default function ServicePage({ service: s }: { service: Service }) {
       {/* Final CTA */}
       <section className="px-5 pb-24 pt-6">
         <Reveal>
-          <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-hairline p-10 text-center sm:p-16">
+          <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-hairline bg-white p-10 text-center shadow-card sm:p-16">
             <div
               className="pointer-events-none absolute inset-0 -z-10"
               style={{
@@ -311,7 +311,7 @@ function HeroVisual({ service: s }: { service: Service }) {
           {rows.map((r) => (
             <div
               key={r.title}
-              className="flex items-center gap-3 rounded-xl border border-hairline bg-white/[0.02] px-3.5 py-3"
+              className="flex items-center gap-3 rounded-xl border border-hairline bg-canvas px-3.5 py-3"
             >
               <span className="flex h-8 w-8 flex-none items-center justify-center rounded-lg accent-soft accent-text">
                 <Icon name={r.icon} className="h-4 w-4" />

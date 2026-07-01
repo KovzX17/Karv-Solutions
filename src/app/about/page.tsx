@@ -21,12 +21,12 @@ const VALUES = [
   {
     icon: "check" as const,
     title: "Depth over breadth",
-    body: "We're a group, but each vertical is run by specialists who live in that world. You get a focused expert, backed by a group that cares about its name.",
+    body: "We're a group, but each vertical is run by specialists who live in that world. You get a focused expert, backed by a group that guards its name.",
   },
   {
     icon: "sparkle" as const,
     title: "Old values, new tools",
-    body: "Classical care, teaching and astrology done with integrity — powered where it helps by modern AI, engineering and design.",
+    body: "Classical care, teaching and astrology done with integrity — powered, where it genuinely helps, by modern AI, engineering and design.",
   },
 ];
 
@@ -37,14 +37,14 @@ export default function AboutPage() {
       <section className="relative overflow-hidden">
         <div className="mx-auto max-w-4xl px-5 pb-14 pt-16 text-center md:pt-24">
           <Reveal>
-            <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white/[0.03] px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-muted">
+            <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-white px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-muted shadow-card">
               About Karv Solutions
             </span>
           </Reveal>
           <Reveal delay={0.06}>
             <h1 className="mt-7 font-display text-5xl font-bold leading-[1] tracking-tight sm:text-6xl">
               A group built on a{" "}
-              <span className="text-gold-gradient">simple stubbornness.</span>
+              <span className="text-brand-gradient">simple stubbornness.</span>
             </h1>
           </Reveal>
           <Reveal delay={0.12}>
@@ -73,7 +73,7 @@ export default function AboutPage() {
               Each time, the answer was the same: gather genuine specialists,
               hold them to an uncompromising standard, and put a single trusted
               name behind the result. That name is{" "}
-              <span className="text-gold">Karv</span>.
+              <span className="font-semibold text-brand">Karv</span>.
             </p>
             <p>
               From a registered clinical establishment to an AI-native software
@@ -87,11 +87,11 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="border-y border-hairline bg-white/[0.015]">
+      <section className="border-y border-hairline bg-white">
         <div className="mx-auto max-w-7xl px-5 py-20">
           <Reveal>
             <div className="mx-auto max-w-2xl text-center">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand">
                 What we stand for
               </p>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
@@ -102,8 +102,8 @@ export default function AboutPage() {
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             {VALUES.map((v, i) => (
               <Reveal key={v.title} delay={i * 0.08}>
-                <div className="card-sheen relative h-full rounded-3xl border border-hairline bg-white/[0.03] p-8">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gold/15 text-gold">
+                <div className="card-sheen relative h-full rounded-3xl border border-hairline bg-canvas p-8">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand/12 text-brand">
                     <Icon name={v.icon} className="h-6 w-6" />
                   </span>
                   <h3 className="mt-5 font-display text-xl font-semibold">{v.title}</h3>
@@ -127,11 +127,11 @@ export default function AboutPage() {
             <Reveal key={s.slug} delay={(i % 3) * 0.06}>
               <Link
                 href={`/${s.slug}`}
-                className="group flex items-center gap-4 rounded-2xl border border-hairline bg-white/[0.02] p-5 transition-colors hover:border-white/20"
+                className="group flex items-center gap-4 rounded-2xl border border-hairline bg-white p-5 shadow-card transition-colors hover:border-brand/40"
               >
                 <span
                   className="flex h-11 w-11 flex-none items-center justify-center rounded-xl"
-                  style={{ backgroundColor: `rgba(${s.accentRgb},0.14)`, color: s.accent }}
+                  style={{ backgroundColor: `rgba(${s.accentRgb},0.12)`, color: s.accent }}
                 >
                   <Icon name={s.icon} className="h-5 w-5" />
                 </span>
@@ -154,10 +154,10 @@ export default function AboutPage() {
       {/* CTA */}
       <section className="px-5 pb-24 pt-6">
         <Reveal>
-          <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-hairline p-10 text-center sm:p-16">
-            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(80%_120%_at_50%_0%,rgba(233,196,106,0.18),transparent_70%)]" />
+          <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-hairline bg-white p-10 text-center shadow-card sm:p-16">
+            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(80%_120%_at_50%_0%,rgba(124,58,237,0.12),transparent_70%)]" />
             <h2 className="mx-auto max-w-2xl font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-              Come see what "properly" feels like.
+              Come see what “properly” feels like.
             </h2>
             <p className="mx-auto mt-4 max-w-md text-lg text-muted">
               Reach out to any of our teams — we're genuinely glad to hear from you.

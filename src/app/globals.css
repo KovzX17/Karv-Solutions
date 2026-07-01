@@ -3,18 +3,18 @@
 @tailwind utilities;
 
 :root {
-  --canvas: #070b16;
-  --ink: #f4f1ea;
-  --muted: #9aa3b8;
-  /* House accent — champagne gold. */
-  --gold: #e9c46a;
-  --gold-bright: #f6dfa0;
-  --gold-deep: #b8893a;
+  --canvas: #f6f5fc;
+  --ink: #1a1626;
+  --muted: #605b73;
+  /* House accent — violet. */
+  --brand: #7c3aed;
+  --brand-bright: #a78bfa;
+  --brand-deep: #6d28d9;
 
-  /* Per-page accent. Defaults to the house gold; each service page overrides
+  /* Per-page accent. Defaults to the house violet; each service page overrides
      --accent and --accent-rgb on its root wrapper. */
-  --accent: #e9c46a;
-  --accent-rgb: 233, 196, 106;
+  --accent: #7c3aed;
+  --accent-rgb: 124, 58, 237;
 
   /* Fontshare families, wired into Tailwind via tailwind.config.ts */
   --font-display: "Clash Display", ui-sans-serif, system-ui, sans-serif;
@@ -36,8 +36,8 @@ body {
 }
 
 /* ── Ambient background ─────────────────────────────────────────────────────
-   A slow, colour-shifting aurora + a fine grain overlay. Sits behind all
-   content and reacts to the active --accent. */
+   Two slow, softly-tinted washes that keep the white canvas from feeling flat
+   without ever fighting the content. Reacts to the active --accent. */
 .ambient {
   position: fixed;
   inset: 0;
@@ -50,41 +50,41 @@ body {
   content: "";
   position: absolute;
   border-radius: 9999px;
-  filter: blur(90px);
-  opacity: 0.5;
+  filter: blur(100px);
+  opacity: 0.85;
 }
 .ambient::before {
   width: 60vw;
   height: 60vw;
-  top: -18vw;
+  top: -20vw;
   left: -8vw;
   background: radial-gradient(
     closest-side,
-    rgba(var(--accent-rgb), 0.28),
+    rgba(var(--accent-rgb), 0.16),
     transparent
   );
   animation: aurora 18s ease-in-out infinite;
 }
 .ambient::after {
-  width: 46vw;
-  height: 46vw;
-  top: -6vw;
-  right: -6vw;
+  width: 48vw;
+  height: 48vw;
+  top: -8vw;
+  right: -8vw;
   background: radial-gradient(
     closest-side,
-    rgba(233, 196, 106, 0.16),
+    rgba(129, 140, 248, 0.12),
     transparent
   );
   animation: aurora 22s ease-in-out infinite reverse;
 }
 
-/* Film-grain overlay. Subtle, fixed, above the aurora but below content. */
+/* Film-grain overlay. Very subtle on the light canvas — texture, not dirt. */
 .grain {
   position: fixed;
   inset: -50%;
   z-index: 1;
   pointer-events: none;
-  opacity: 0.045;
+  opacity: 0.025;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   background-size: 200px 200px;
 }
@@ -101,24 +101,24 @@ body {
   border-color: rgba(var(--accent-rgb), 0.45);
 }
 .accent-soft {
-  background-color: rgba(var(--accent-rgb), 0.12);
+  background-color: rgba(var(--accent-rgb), 0.1);
 }
 .accent-ring {
-  box-shadow: 0 0 0 1px rgba(var(--accent-rgb), 0.35);
+  box-shadow: 0 0 0 1px rgba(var(--accent-rgb), 0.25);
 }
 .accent-glow {
-  box-shadow: 0 0 60px 0 rgba(var(--accent-rgb), 0.28);
+  box-shadow: 0 24px 60px -22px rgba(var(--accent-rgb), 0.5);
 }
 .accent-glow-sm {
-  box-shadow: 0 0 24px 0 rgba(var(--accent-rgb), 0.24);
+  box-shadow: 0 14px 30px -14px rgba(var(--accent-rgb), 0.4);
 }
 
-/* Accent gradient text for hero highlights. */
+/* Accent gradient text for hero highlights. Kept dark enough to read on white. */
 .text-accent-gradient {
   background: linear-gradient(
     100deg,
     var(--accent) 0%,
-    color-mix(in srgb, var(--accent) 55%, #ffffff) 55%,
+    color-mix(in srgb, var(--accent) 60%, #000000) 55%,
     var(--accent) 100%
   );
   -webkit-background-clip: text;
@@ -127,24 +127,20 @@ body {
   color: transparent;
 }
 
-/* House gold gradient text (parent brand). */
-.text-gold-gradient {
-  background: linear-gradient(100deg, #b8893a 0%, #f6dfa0 45%, #e9c46a 100%);
+/* House violet gradient text (parent brand). */
+.text-brand-gradient {
+  background: linear-gradient(100deg, #6d28d9 0%, #a855f7 45%, #7c3aed 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: transparent;
 }
 
-/* Glassy card surface used across the site. */
+/* Glassy card surface used across the site (light frost). */
 .glass {
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.04),
-    rgba(255, 255, 255, 0.015)
-  );
-  border: 1px solid var(--tw-hairline, rgba(244, 241, 234, 0.1));
-  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(26, 22, 38, 0.08);
+  backdrop-filter: blur(12px) saturate(140%);
 }
 
 /* Hairline gradient divider. */
@@ -153,7 +149,7 @@ body {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(244, 241, 234, 0.18),
+    rgba(26, 22, 38, 0.14),
     transparent
   );
 }
@@ -176,8 +172,8 @@ body {
   padding: 1px;
   background: linear-gradient(
     180deg,
-    rgba(var(--accent-rgb), 0.5),
-    transparent 40%
+    rgba(var(--accent-rgb), 0.45),
+    transparent 45%
   );
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
@@ -191,14 +187,14 @@ body {
 }
 
 ::selection {
-  background: var(--gold);
-  color: #070b16;
+  background: var(--brand);
+  color: #ffffff;
 }
 
-/* Thin scrollbar tuned to the dark theme. */
+/* Thin scrollbar tuned to the light theme. */
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(233, 196, 106, 0.3) transparent;
+  scrollbar-color: rgba(124, 58, 237, 0.35) transparent;
 }
 
 /* Legal document typography. */
@@ -206,7 +202,7 @@ body {
   line-height: 1.7;
 }
 .legal a {
-  color: var(--gold);
+  color: var(--brand);
   text-decoration: underline;
 }
 

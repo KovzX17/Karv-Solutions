@@ -35,20 +35,20 @@ export default function SiteFooter() {
                 href={whatsapp("Hi Karv Solutions — I'd like to get in touch.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2.5 text-ink/85 transition-colors hover:text-gold"
+                className="flex items-center gap-2.5 text-ink/85 transition-colors hover:text-brand"
               >
-                <Icon name="phone" className="h-4 w-4 text-gold" />
+                <Icon name="phone" className="h-4 w-4 text-brand" />
                 {COMPANY.phoneDisplay}
               </a>
               <a
                 href={CONTACT_MAILTO}
-                className="flex items-center gap-2.5 text-ink/85 transition-colors hover:text-gold"
+                className="flex items-center gap-2.5 text-ink/85 transition-colors hover:text-brand"
               >
-                <Icon name="mail" className="h-4 w-4 text-gold" />
+                <Icon name="mail" className="h-4 w-4 text-brand" />
                 {COMPANY.email}
               </a>
               <div className="flex items-center gap-2.5 text-ink/85">
-                <Icon name="pin" className="h-4 w-4 text-gold" />
+                <Icon name="pin" className="h-4 w-4 text-brand" />
                 {COMPANY.city}
               </div>
             </div>
@@ -57,7 +57,7 @@ export default function SiteFooter() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
-              className="mt-6 inline-flex h-10 w-10 items-center justify-center rounded-full border border-hairline text-ink/85 transition-colors hover:border-gold/50 hover:text-gold"
+              className="mt-6 inline-flex h-10 w-10 items-center justify-center rounded-full border border-hairline text-ink/85 transition-colors hover:border-brand/50 hover:text-brand"
             >
               <WhatsAppIcon />
             </a>
@@ -96,7 +96,7 @@ export default function SiteFooter() {
                 <li key={l.href}>
                   <Link
                     href={l.href}
-                    className="text-sm text-ink/80 transition-colors hover:text-gold"
+                    className="text-sm text-ink/80 transition-colors hover:text-brand"
                   >
                     {l.label}
                   </Link>

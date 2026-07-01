@@ -9,20 +9,20 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // "Private-office at midnight" — deep navy canvas, warm ivory ink,
-        // champagne-gold as the house accent. Each vertical layers its own
-        // accent on top via the --accent CSS variable (see globals.css).
-        canvas: "#070B16", // deep midnight navy-black
-        canvas2: "#0B1020", // slightly lifted panels
-        ink: "#F4F1EA", // warm ivory
-        muted: "#9AA3B8", // cool grey-blue for secondary text
-        gold: "#E9C46A", // house accent — champagne gold
-        goldBright: "#F6DFA0",
-        goldDeep: "#B8893A",
-        surface: "#0D1324",
-        panel: "#0E1424",
-        hairline: "rgba(244,241,234,0.10)",
-        hairlineStrong: "rgba(244,241,234,0.18)",
+        // "Gallery white" — a soft lavender-white canvas with near-black violet
+        // ink and a single vivid violet as the house accent. Each vertical layers
+        // its own accent on top via the --accent CSS variable (see globals.css).
+        canvas: "#F6F5FC", // soft lavender-white page
+        canvas2: "#FFFFFF", // pure-white lifted panels/cards
+        ink: "#1A1626", // near-black with a violet undertone
+        muted: "#605B73", // slate for secondary text (AA on white)
+        brand: "#7C3AED", // house accent — violet
+        brandBright: "#A78BFA",
+        brandDeep: "#6D28D9",
+        surface: "#FFFFFF",
+        panel: "#FFFFFF",
+        hairline: "rgba(26,22,38,0.08)",
+        hairlineStrong: "rgba(26,22,38,0.14)",
       },
       fontFamily: {
         display: ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
@@ -30,11 +30,11 @@ const config: Config = {
         sans: ["var(--font-body)", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        gold: "0 0 60px 0 rgba(233,196,106,0.22)",
-        goldSm: "0 0 26px 0 rgba(233,196,106,0.20)",
-        card: "0 20px 60px -20px rgba(0,0,0,0.6)",
-        accent: "0 0 60px 0 rgba(var(--accent-rgb),0.28)",
-        accentSm: "0 0 24px 0 rgba(var(--accent-rgb),0.24)",
+        brand: "0 18px 40px -18px rgba(124,58,237,0.45)",
+        brandSm: "0 10px 24px -12px rgba(124,58,237,0.40)",
+        card: "0 22px 50px -28px rgba(26,22,38,0.22)",
+        accent: "0 18px 40px -16px rgba(var(--accent-rgb),0.42)",
+        accentSm: "0 10px 24px -12px rgba(var(--accent-rgb),0.36)",
       },
       keyframes: {
         grain: {
